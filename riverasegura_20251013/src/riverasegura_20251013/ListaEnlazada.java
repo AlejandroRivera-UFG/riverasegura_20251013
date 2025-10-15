@@ -56,7 +56,7 @@ public class ListaEnlazada {
     public void eliminar(int data){
         
         if(cabeza == null){
-            System.out.println("La lista esta vacia, no pude eliminar datos");
+            System.out.println("La lista esta vacia, no puede eliminar datos");
         }
         if(cabeza.data == data){
             cabeza = cabeza.siguiente;
